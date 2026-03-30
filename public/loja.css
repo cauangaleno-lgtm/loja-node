@@ -1,0 +1,86 @@
+/* Background */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+}
+
+body {
+    min-height: 100vh;
+    background: url(/img/background/Bobber-motorcycle_1920x1080\ -\ Editado.jpg) no-repeat;
+    background-position-x: center;
+    background-size: cover;
+}
+
+/* navBar */
+
+#navheader {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    background: #00000083;
+    backdrop-filter: blur(1000px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+    color: #fff;
+}
+
+#navheader:hover h1{
+    cursor: pointer;
+}
+
+#navbar{
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    
+}
+
+#navbar a {
+    position: relative;
+    text-decoration: none;
+    color: #fff;
+    opacity: 100%;
+    font-size: large;
+    font-weight: 600;
+    margin-left: 40px;
+    
+}
+
+.animacao::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: #fff;
+    border-radius: 5px;
+    transform: scaleX(0);
+    transition: transform .4s;
+    transform-origin: right;
+}
+
+.animacao:hover::after{
+    transform-origin: left;
+    transform: scaleX(1);
+}
+
+.ativado::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: #fff;
+    border-radius: 5px;
+}
+
